@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Flor amarilla giratoria</title>
+  <style>
+    html,body{height:100%;margin:0}
+    body{
+      margin:0;
+      min-height:100vh;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      background:#fffaf0;
+      font-family:Inter, Arial, sans-serif;
+      color:#222;
+      gap:18px;
+      padding:24px;
+    }
+
+    h1{margin:0;font-size:20px}
+
+    .flower{
+      width:200px;
+      height:200px;
+      animation: spin 12s linear infinite;
+      transform-origin: 50% 50%;
+    }
+
+    @keyframes spin{
+      from{transform:rotate(0deg)}
+      to{transform:rotate(360deg)}
+    }
+
+    .text-box{
+      width:90%;
+      max-width:520px;
+      min-height:100px;
+      padding:14px;
+      border:1px solid #f0d87a;
+      border-radius:10px;
+      background:#fffef8;
+      font-size:16px;
+      line-height:1.5;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.03);
+    }
+  </style>
+</head>
+<body>
+  <h1>Flor amarilla</h1>
+
+  <svg class="flower" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+
+    <g fill="#ffd94b" stroke="#f0c84a" stroke-width="2">
+      <ellipse cx="100" cy="40" rx="30" ry="14"/>
+      <ellipse cx="100" cy="160" rx="30" ry="14"/>
+      <ellipse cx="40" cy="100" rx="14" ry="30"/>
+      <ellipse cx="160" cy="100" rx="14" ry="30"/>
+      <ellipse cx="60" cy="60" rx="24" ry="12" transform="rotate(-45 60 60)"/>
+      <ellipse cx="140" cy="60" rx="24" ry="12" transform="rotate(45 140 60)"/>
+      <ellipse cx="60" cy="140" rx="24" ry="12" transform="rotate(45 60 140)"/>
+      <ellipse cx="140" cy="140" rx="24" ry="12" transform="rotate(-45 140 140)"/>
+    </g>
+    
+    <circle cx="100" cy="100" r="20" fill="#c97d10" />
+  </svg>
+
+  
+  <div class="text-box">
+    despues le doy el ramo hay miramos estos dias 
+  </div>
+</body>
+</html>
